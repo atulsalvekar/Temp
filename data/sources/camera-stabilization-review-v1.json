@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "reviewer_id": "codex_official_stabilization_review_v1",
+  "reviewed_at": "2026-08-04T23:55:00Z",
+  "records": [
+    {
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-R1",
+      "in_body_stabilization": true,
+      "canonical_url": "https://www.usa.canon.com/support/p/Cameras/EOS-Digital-Cameras/6577C002",
+      "page_type": "support",
+      "evidence_locator": "image_stabilization.still_photo_is.in_body"
+    },
+    {
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-R3",
+      "in_body_stabilization": true,
+      "canonical_url": "https://www.usa.canon.com/shop/p/eos-r3",
+      "page_type": "product",
+      "evidence_locator": "image_stabilization.still_photo_is.in_body"
+    },
+    {
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-R5",
+      "in_body_stabilization": true,
+      "canonical_url": "https://www.usa.canon.com/shop/p/eos-r5",
+      "page_type": "product",
+      "evidence_locator": "image_stabilization.still_photo_is.in_body"
+    },
+    {
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-R5-MARK-II",
+      "in_body_stabilization": true,
+      "canonical_url": "https://www.usa.canon.com/shop/p/eos-r5-mark-ii",
+      "page_type": "product",
+      "evidence_locator": "image_stabilization.still_photo_is.in_body"
+    },
+    {
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-R6",
+      "in_body_stabilization": true,
+      "canonical_url": "https://www.usa.canon.com/support/p/eos-r6",
+      "page_type": "support",
+      "evidence_locator": "image_stabilization.still_photo_is.in_body"
+    },
+    {
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-R6-MARK-II",
+      "in_body_stabilization": true,
+      "canonical_url": "https://www.usa.canon.com/support/p/eos-r6-mark-ii",
+      "page_type": "support",
+      "evidence_locator": "image_stabilization.still_photo_is.in_body"
+    },
+    {
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "Z30",
+      "in_body_stabilization": false,
+      "canonical_url": "https://www.nikonusa.com/p/z-30/1749/overview",
+      "page_type": "product",
+      "evidence_locator": "vibration_reduction.lens_or_electronic_only"
+    },
+    {
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "Z5",
+      "in_body_stabilization": true,
+      "canonical_url": "https://www.nikonusa.com/p/z-5/1642/overview",
+      "page_type": "product",
+      "evidence_locator": "vibration_reduction.five_axis_image_sensor_shift"
+    },
+    {
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "Z50",
+      "in_body_stabilization": false,
+      "canonical_url": "https://www.nikonusa.com/p/z-50/1632/overview",
+      "page_type": "product",
+      "evidence_locator": "vibration_reduction.lens_or_electronic_only"
+    },
+    {
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "Z50II",
+      "in_body_stabilization": false,
+      "canonical_url": "https://www.nikonusa.com/p/z50ii/1788/overview",
+      "page_type": "product",
+      "evidence_locator": "vibration_reduction.lens_or_electronic_only"
+    },
+    {
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "Z6II",
+      "in_body_stabilization": true,
+      "canonical_url": "https://www.nikonusa.com/en/nikon-products/product/mirrorless-cameras/z-6ii.html",
+      "page_type": "specification",
+      "evidence_locator": "vibration_reduction.five_axis_image_sensor_shift"
+    },
+    {
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "Z7II",
+      "in_body_stabilization": true,
+      "canonical_url": "https://www.nikonusa.com/p/z-7ii/1653/overview",
+      "page_type": "product",
+      "evidence_locator": "vibration_reduction.five_axis_image_sensor_shift"
+    },
+    {
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "Z8",
+      "in_body_stabilization": true,
+      "canonical_url": "https://www.nikonusa.com/p/z-8/2045/overview",
+      "page_type": "product",
+      "evidence_locator": "vibration_reduction.five_axis_image_sensor_shift"
+    },
+    {
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "Z9",
+      "in_body_stabilization": true,
+      "canonical_url": "https://www.nikonusa.com/p/z-9/1669/overview",
+      "page_type": "product",
+      "evidence_locator": "vibration_reduction.five_axis_image_sensor_shift"
+    },
+    {
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "ZF",
+      "in_body_stabilization": true,
+      "canonical_url": "https://www.nikonusa.com/p/z-f/1761/overview",
+      "page_type": "product",
+      "evidence_locator": "vibration_reduction.five_axis_image_sensor_shift"
+    },
+    {
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "ZFC",
+      "in_body_stabilization": false,
+      "canonical_url": "https://www.nikonusa.com/p/z-fc/13610/overview",
+      "page_type": "product",
+      "evidence_locator": "vibration_reduction.lens_or_electronic_only"
+    },
+    {
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-1/B",
+      "in_body_stabilization": true,
+      "canonical_url": "https://www.sony.com/electronics/support/e-mount-body-ilce-1-series/ilce-1/specifications",
+      "page_type": "specification",
+      "evidence_locator": "image_stabilization.type.image_sensor_shift"
+    },
+    {
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-1M2/B",
+      "in_body_stabilization": true,
+      "canonical_url": "https://www.sony.com/electronics/support/e-mount-body-ilce-1-series/ilce-1m2/specifications",
+      "page_type": "specification",
+      "evidence_locator": "image_stabilization.type.image_sensor_shift"
+    },
+    {
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-7C/B",
+      "in_body_stabilization": true,
+      "canonical_url": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7c/specifications",
+      "page_type": "specification",
+      "evidence_locator": "image_stabilization.type.image_sensor_shift"
+    },
+    {
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-7CM2/B",
+      "in_body_stabilization": true,
+      "canonical_url": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7cm2/specifications",
+      "page_type": "specification",
+      "evidence_locator": "image_stabilization.type.image_sensor_shift"
+    },
+    {
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-7CR/S",
+      "in_body_stabilization": true,
+      "canonical_url": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7cr/specifications",
+      "page_type": "specification",
+      "evidence_locator": "image_stabilization.type.image_sensor_shift"
+    },
+    {
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-7M3/B",
+      "in_body_stabilization": true,
+      "canonical_url": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7m3/specifications",
+      "page_type": "specification",
+      "evidence_locator": "image_stabilization.type.image_sensor_shift"
+    },
+    {
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-7M4/B",
+      "in_body_stabilization": true,
+      "canonical_url": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7m4/specifications",
+      "page_type": "specification",
+      "evidence_locator": "image_stabilization.type.image_sensor_shift"
+    },
+    {
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-7RM3/B",
+      "in_body_stabilization": true,
+      "canonical_url": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm3/specifications",
+      "page_type": "specification",
+      "evidence_locator": "image_stabilization.type.image_sensor_shift"
+    },
+    {
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-7RM4/B",
+      "in_body_stabilization": true,
+      "canonical_url": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm4/specifications",
+      "page_type": "specification",
+      "evidence_locator": "image_stabilization.type.image_sensor_shift"
+    },
+    {
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-7RM5/B",
+      "in_body_stabilization": true,
+      "canonical_url": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm5/specifications",
+      "page_type": "specification",
+      "evidence_locator": "image_stabilization.type.image_sensor_shift"
+    },
+    {
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-7RM6/B",
+      "in_body_stabilization": true,
+      "canonical_url": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications",
+      "page_type": "specification",
+      "evidence_locator": "image_stabilization.type.image_sensor_shift"
+    },
+    {
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-7SM2/B",
+      "in_body_stabilization": true,
+      "canonical_url": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7sm2/specifications",
+      "page_type": "specification",
+      "evidence_locator": "image_stabilization.type.image_sensor_shift"
+    },
+    {
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-7SM3/B",
+      "in_body_stabilization": true,
+      "canonical_url": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7sm3/specifications",
+      "page_type": "specification",
+      "evidence_locator": "image_stabilization.type.image_sensor_shift"
+    },
+    {
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-9M3/B",
+      "in_body_stabilization": true,
+      "canonical_url": "https://www.sony.com/electronics/support/e-mount-body-ilce-9-series/ilce-9m3/specifications",
+      "page_type": "specification",
+      "evidence_locator": "image_stabilization.type.image_sensor_shift"
+    },
+    {
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ZV-E10M2/B",
+      "in_body_stabilization": false,
+      "canonical_url": "https://www.sony.com/electronics/support/e-mount-body-zv-e-series/zv-e10m2/specifications",
+      "page_type": "specification",
+      "evidence_locator": "image_stabilization.type.lens_or_electronic_only"
+    }
+  ]
+}

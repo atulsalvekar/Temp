@@ -1,0 +1,1591 @@
+{
+  "average_populated_facts": 18.74,
+  "catalog_version": "catalog-2026.08.05.1",
+  "evidence_readiness_counts": {
+    "limited_evidence": 34,
+    "substantial_comparison": 68
+  },
+  "field_coverage_counts": {
+    "body_depth_mm": 68,
+    "body_height_mm": 68,
+    "body_width_mm": 68,
+    "effective_megapixels": 84,
+    "fully_articulating_screen": 12,
+    "image_height_px": 79,
+    "image_processor": 67,
+    "image_width_px": 79,
+    "in_body_stabilization": 37,
+    "lens_mount": 87,
+    "manufacturer": 102,
+    "manufacturer_product_id": 102,
+    "market": 102,
+    "max_video_resolution": 6,
+    "model_name": 102,
+    "product_status": 102,
+    "product_type": 102,
+    "rear_display_resolution_dots": 62,
+    "rear_display_size_in": 42,
+    "sensor_format": 87,
+    "sensor_height_mm": 85,
+    "sensor_type": 64,
+    "sensor_width_mm": 85,
+    "supports_cfexpress_cards": 22,
+    "supports_sd_cards": 70,
+    "touchscreen": 39,
+    "viewfinder_resolution_dots": 22,
+    "viewfinder_type": 66
+  },
+  "maximum_populated_facts": 26,
+  "minimum_populated_facts": 6,
+  "record_count": 102,
+  "records": [
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "5137C002",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance"
+      ],
+      "model_name": "EOS R7",
+      "populated_fact_count": 24
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "5803C002",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance"
+      ],
+      "model_name": "EOS R8",
+      "populated_fact_count": 24
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-1D-X-MARK-II",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "storage",
+        "video"
+      ],
+      "model_name": "EOS-1D X Mark II",
+      "populated_fact_count": 22
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-1D-X-MARK-III",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "EOS-1D X Mark III",
+      "populated_fact_count": 22
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-5D-MARK-III",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "EOS 5D Mark III",
+      "populated_fact_count": 22
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-5D-MARK-IV",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "EOS 5D Mark IV",
+      "populated_fact_count": 22
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-5DS",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "EOS 5DS",
+      "populated_fact_count": 22
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-5DS-R",
+      "missing_comparison_families": [
+        "imaging",
+        "compatibility",
+        "physical",
+        "comparison_depth"
+      ],
+      "missing_families": [
+        "compatibility",
+        "display",
+        "environmental",
+        "imaging",
+        "performance",
+        "physical",
+        "storage",
+        "video"
+      ],
+      "model_name": "EOS 5DS R",
+      "populated_fact_count": 6
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-6D",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "EOS 6D",
+      "populated_fact_count": 20
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-6D-MARK-II",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "EOS 6D Mark II",
+      "populated_fact_count": 24
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-77D",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "EOS 77D",
+      "populated_fact_count": 24
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-7D-MARK-II",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "EOS 7D Mark II",
+      "populated_fact_count": 21
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-80D",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "EOS 80D",
+      "populated_fact_count": 24
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-90D",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "EOS 90D",
+      "populated_fact_count": 24
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-R",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "EOS R",
+      "populated_fact_count": 21
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-R1",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "EOS R1",
+      "populated_fact_count": 25
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-R10",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "EOS R10",
+      "populated_fact_count": 21
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-R100",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "display",
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "EOS R100",
+      "populated_fact_count": 19
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-R3",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "display",
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "EOS R3",
+      "populated_fact_count": 20
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-R5",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "EOS R5",
+      "populated_fact_count": 23
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-R5-C",
+      "missing_comparison_families": [
+        "imaging",
+        "compatibility",
+        "physical",
+        "comparison_depth"
+      ],
+      "missing_families": [
+        "compatibility",
+        "display",
+        "environmental",
+        "imaging",
+        "performance",
+        "physical",
+        "storage",
+        "video"
+      ],
+      "model_name": "EOS R5 C",
+      "populated_fact_count": 6
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-R5-MARK-II",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "EOS R5 Mark II",
+      "populated_fact_count": 24
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-R50",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "EOS R50",
+      "populated_fact_count": 21
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-R50-V",
+      "missing_comparison_families": [
+        "physical"
+      ],
+      "missing_families": [
+        "display",
+        "environmental",
+        "performance",
+        "physical",
+        "storage",
+        "video"
+      ],
+      "model_name": "EOS R50 V",
+      "populated_fact_count": 14
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-R6",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "EOS R6",
+      "populated_fact_count": 21
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-R6-MARK-II",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "EOS R6 Mark II",
+      "populated_fact_count": 22
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-REBEL-SL2",
+      "missing_comparison_families": [
+        "imaging",
+        "compatibility",
+        "physical",
+        "comparison_depth"
+      ],
+      "missing_families": [
+        "compatibility",
+        "display",
+        "environmental",
+        "imaging",
+        "performance",
+        "physical",
+        "storage",
+        "video"
+      ],
+      "model_name": "EOS Rebel SL2",
+      "populated_fact_count": 6
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-REBEL-SL3",
+      "missing_comparison_families": [
+        "imaging",
+        "compatibility",
+        "physical",
+        "comparison_depth"
+      ],
+      "missing_families": [
+        "compatibility",
+        "display",
+        "environmental",
+        "imaging",
+        "performance",
+        "physical",
+        "storage",
+        "video"
+      ],
+      "model_name": "EOS Rebel SL3",
+      "populated_fact_count": 6
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-REBEL-T6",
+      "missing_comparison_families": [
+        "imaging",
+        "compatibility",
+        "physical",
+        "comparison_depth"
+      ],
+      "missing_families": [
+        "compatibility",
+        "display",
+        "environmental",
+        "imaging",
+        "performance",
+        "physical",
+        "storage",
+        "video"
+      ],
+      "model_name": "EOS Rebel T6",
+      "populated_fact_count": 6
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-REBEL-T6I",
+      "missing_comparison_families": [
+        "imaging",
+        "compatibility",
+        "physical",
+        "comparison_depth"
+      ],
+      "missing_families": [
+        "compatibility",
+        "display",
+        "environmental",
+        "imaging",
+        "performance",
+        "physical",
+        "storage",
+        "video"
+      ],
+      "model_name": "EOS Rebel T6i",
+      "populated_fact_count": 6
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-REBEL-T7",
+      "missing_comparison_families": [
+        "imaging",
+        "compatibility",
+        "physical",
+        "comparison_depth"
+      ],
+      "missing_families": [
+        "compatibility",
+        "display",
+        "environmental",
+        "imaging",
+        "performance",
+        "physical",
+        "storage",
+        "video"
+      ],
+      "model_name": "EOS Rebel T7",
+      "populated_fact_count": 6
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-REBEL-T7I",
+      "missing_comparison_families": [
+        "imaging",
+        "compatibility",
+        "physical",
+        "comparison_depth"
+      ],
+      "missing_families": [
+        "compatibility",
+        "display",
+        "environmental",
+        "imaging",
+        "performance",
+        "physical",
+        "storage",
+        "video"
+      ],
+      "model_name": "EOS Rebel T7i",
+      "populated_fact_count": 6
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-REBEL-T8I",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "EOS Rebel T8i",
+      "populated_fact_count": 24
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Canon",
+      "manufacturer_product_id": "EOS-RP",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "EOS RP",
+      "populated_fact_count": 21
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "1688",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance"
+      ],
+      "model_name": "Z5II",
+      "populated_fact_count": 24
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "1892",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance"
+      ],
+      "model_name": "Z6III",
+      "populated_fact_count": 26
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "D300",
+      "missing_comparison_families": [
+        "physical"
+      ],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "physical",
+        "storage",
+        "video"
+      ],
+      "model_name": "D300",
+      "populated_fact_count": 15
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "D300S",
+      "missing_comparison_families": [
+        "physical"
+      ],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "physical",
+        "video"
+      ],
+      "model_name": "D300S",
+      "populated_fact_count": 16
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "D4",
+      "missing_comparison_families": [
+        "physical"
+      ],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "physical",
+        "storage",
+        "video"
+      ],
+      "model_name": "D4",
+      "populated_fact_count": 15
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "D4S",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "storage",
+        "video"
+      ],
+      "model_name": "D4S",
+      "populated_fact_count": 19
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "D5",
+      "missing_comparison_families": [
+        "physical"
+      ],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "physical",
+        "storage",
+        "video"
+      ],
+      "model_name": "D5",
+      "populated_fact_count": 17
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "D500",
+      "missing_comparison_families": [
+        "physical"
+      ],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "physical",
+        "video"
+      ],
+      "model_name": "D500",
+      "populated_fact_count": 19
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "D5500",
+      "missing_comparison_families": [
+        "physical"
+      ],
+      "missing_families": [
+        "display",
+        "environmental",
+        "performance",
+        "physical",
+        "video"
+      ],
+      "model_name": "D5500",
+      "populated_fact_count": 14
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "D5600",
+      "missing_comparison_families": [
+        "physical"
+      ],
+      "missing_families": [
+        "display",
+        "environmental",
+        "performance",
+        "physical",
+        "video"
+      ],
+      "model_name": "D5600",
+      "populated_fact_count": 14
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "D6",
+      "missing_comparison_families": [
+        "physical"
+      ],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "physical",
+        "video"
+      ],
+      "model_name": "D6",
+      "populated_fact_count": 19
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "D700",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "storage",
+        "video"
+      ],
+      "model_name": "D700",
+      "populated_fact_count": 19
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "D7100",
+      "missing_comparison_families": [
+        "physical"
+      ],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "physical",
+        "video"
+      ],
+      "model_name": "D7100",
+      "populated_fact_count": 16
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "D7200",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "D7200",
+      "populated_fact_count": 21
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "D750",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "D750",
+      "populated_fact_count": 21
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "D7500",
+      "missing_comparison_families": [
+        "physical"
+      ],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "physical",
+        "video"
+      ],
+      "model_name": "D7500",
+      "populated_fact_count": 17
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "D780",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "D780",
+      "populated_fact_count": 22
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "D800",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "D800",
+      "populated_fact_count": 20
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "D800E",
+      "missing_comparison_families": [
+        "imaging",
+        "compatibility",
+        "physical",
+        "comparison_depth"
+      ],
+      "missing_families": [
+        "compatibility",
+        "display",
+        "environmental",
+        "imaging",
+        "performance",
+        "physical",
+        "storage",
+        "video"
+      ],
+      "model_name": "D800E",
+      "populated_fact_count": 6
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "D810",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "D810",
+      "populated_fact_count": 19
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "D810A",
+      "missing_comparison_families": [
+        "imaging",
+        "compatibility",
+        "physical",
+        "comparison_depth"
+      ],
+      "missing_families": [
+        "compatibility",
+        "display",
+        "environmental",
+        "imaging",
+        "performance",
+        "physical",
+        "storage",
+        "video"
+      ],
+      "model_name": "D810A",
+      "populated_fact_count": 6
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "D850",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "D850",
+      "populated_fact_count": 18
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "Z30",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "Z30",
+      "populated_fact_count": 22
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "Z5",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "Z5",
+      "populated_fact_count": 22
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "Z50",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "Z50",
+      "populated_fact_count": 22
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "Z50II",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "Z50II",
+      "populated_fact_count": 24
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "Z6",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "Z6",
+      "populated_fact_count": 23
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "Z6II",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "Z 6II",
+      "populated_fact_count": 20
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "Z7",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "Z7",
+      "populated_fact_count": 21
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "Z7II",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "Z 7II",
+      "populated_fact_count": 20
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "Z8",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "Z8",
+      "populated_fact_count": 25
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "Z9",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "Z9",
+      "populated_fact_count": 24
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "ZF",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "Z f",
+      "populated_fact_count": 23
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Nikon",
+      "manufacturer_product_id": "ZFC",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "Z fc",
+      "populated_fact_count": 23
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-1/B",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "Alpha 1",
+      "populated_fact_count": 25
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-1M2/B",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "Alpha 1 II",
+      "populated_fact_count": 25
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-6000/B",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "Alpha 6000",
+      "populated_fact_count": 23
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-6100/B",
+      "missing_comparison_families": [
+        "physical"
+      ],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "physical",
+        "storage",
+        "video"
+      ],
+      "model_name": "Alpha 6100",
+      "populated_fact_count": 14
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-6300/B",
+      "missing_comparison_families": [
+        "physical"
+      ],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "physical",
+        "video"
+      ],
+      "model_name": "Alpha 6300",
+      "populated_fact_count": 18
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-6400/B",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "Alpha 6400",
+      "populated_fact_count": 22
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-6500/B",
+      "missing_comparison_families": [
+        "physical"
+      ],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "physical",
+        "video"
+      ],
+      "model_name": "Alpha 6500",
+      "populated_fact_count": 18
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-6600/B",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "Alpha 6600",
+      "populated_fact_count": 22
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-6700/B",
+      "missing_comparison_families": [
+        "physical"
+      ],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "physical"
+      ],
+      "model_name": "Alpha 6700",
+      "populated_fact_count": 19
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-7/B",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "Alpha 7",
+      "populated_fact_count": 21
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-7C/B",
+      "missing_comparison_families": [
+        "imaging",
+        "compatibility",
+        "physical",
+        "comparison_depth"
+      ],
+      "missing_families": [
+        "compatibility",
+        "display",
+        "environmental",
+        "imaging",
+        "performance",
+        "physical",
+        "storage",
+        "video"
+      ],
+      "model_name": "Alpha 7C",
+      "populated_fact_count": 7
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-7CM2/B",
+      "missing_comparison_families": [
+        "imaging",
+        "compatibility",
+        "physical",
+        "comparison_depth"
+      ],
+      "missing_families": [
+        "compatibility",
+        "display",
+        "environmental",
+        "imaging",
+        "performance",
+        "physical",
+        "storage",
+        "video"
+      ],
+      "model_name": "Alpha 7C II",
+      "populated_fact_count": 7
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-7CR/S",
+      "missing_comparison_families": [
+        "physical"
+      ],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "physical",
+        "storage",
+        "video"
+      ],
+      "model_name": "Alpha 7CR",
+      "populated_fact_count": 16
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-7M2/B",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "Alpha 7 II",
+      "populated_fact_count": 21
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-7M3/B",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "Alpha 7 III",
+      "populated_fact_count": 23
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-7M4/B",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "Alpha 7 IV",
+      "populated_fact_count": 23
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-7M5/B",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance"
+      ],
+      "model_name": "Alpha 7 V",
+      "populated_fact_count": 24
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-7R/B",
+      "missing_comparison_families": [
+        "imaging",
+        "compatibility",
+        "physical",
+        "comparison_depth"
+      ],
+      "missing_families": [
+        "compatibility",
+        "display",
+        "environmental",
+        "imaging",
+        "performance",
+        "physical",
+        "storage",
+        "video"
+      ],
+      "model_name": "Alpha 7R",
+      "populated_fact_count": 6
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-7RM2/B",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "Alpha 7R II",
+      "populated_fact_count": 21
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-7RM3/B",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "Alpha 7R III",
+      "populated_fact_count": 23
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-7RM4/B",
+      "missing_comparison_families": [
+        "physical"
+      ],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "physical",
+        "video"
+      ],
+      "model_name": "Alpha 7R IV",
+      "populated_fact_count": 21
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-7RM5/B",
+      "missing_comparison_families": [
+        "physical"
+      ],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "physical",
+        "video"
+      ],
+      "model_name": "Alpha 7R V",
+      "populated_fact_count": 21
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-7RM6/B",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "display",
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "Alpha 7R VI",
+      "populated_fact_count": 21
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-7S/B",
+      "missing_comparison_families": [
+        "imaging",
+        "compatibility",
+        "physical",
+        "comparison_depth"
+      ],
+      "missing_families": [
+        "compatibility",
+        "display",
+        "environmental",
+        "imaging",
+        "performance",
+        "physical",
+        "storage",
+        "video"
+      ],
+      "model_name": "Alpha 7S",
+      "populated_fact_count": 6
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-7SM2/B",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "Alpha 7S II",
+      "populated_fact_count": 23
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-7SM3/B",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "Alpha 7S III",
+      "populated_fact_count": 25
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-9/B",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "Alpha 9",
+      "populated_fact_count": 20
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-9M2/B",
+      "missing_comparison_families": [
+        "imaging",
+        "compatibility",
+        "physical",
+        "comparison_depth"
+      ],
+      "missing_families": [
+        "compatibility",
+        "display",
+        "environmental",
+        "imaging",
+        "performance",
+        "physical",
+        "storage",
+        "video"
+      ],
+      "model_name": "Alpha 9 II",
+      "populated_fact_count": 6
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILCE-9M3/B",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "display",
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "Alpha 9 III",
+      "populated_fact_count": 21
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILME-FX3/B",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "FX3",
+      "populated_fact_count": 23
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ILME-FX30/B",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "FX30",
+      "populated_fact_count": 21
+    },
+    {
+      "evidence_readiness": "limited_evidence",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ZV-E1/B",
+      "missing_comparison_families": [
+        "physical",
+        "comparison_depth"
+      ],
+      "missing_families": [
+        "display",
+        "environmental",
+        "performance",
+        "physical",
+        "storage",
+        "video"
+      ],
+      "model_name": "ZV-E1",
+      "populated_fact_count": 12
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ZV-E10/B",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "storage",
+        "video"
+      ],
+      "model_name": "ZV-E10",
+      "populated_fact_count": 20
+    },
+    {
+      "evidence_readiness": "substantial_comparison",
+      "manufacturer": "Sony",
+      "manufacturer_product_id": "ZV-E10M2/B",
+      "missing_comparison_families": [],
+      "missing_families": [
+        "environmental",
+        "performance",
+        "video"
+      ],
+      "model_name": "ZV-E10 II",
+      "populated_fact_count": 22
+    }
+  ],
+  "schema_version": 2
+}

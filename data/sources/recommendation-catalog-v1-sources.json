@@ -1,0 +1,333 @@
+{
+  "schema_version": 1,
+  "catalog_version": "catalog@1.0.0",
+  "offer_version": "recommendation_offers_2026.08.05",
+  "sources": [
+    {
+      "source_id": "nikon_z50ii_official_20260805",
+      "source_name": "Nikon Z50II product and specifications",
+      "canonical_url": "https://www.nikonusa.com/p/z50ii/1784/overview",
+      "retrieved_at": "2026-08-05T19:35:00Z",
+      "source_type": "official_manufacturer",
+      "terms_review_status": "approved_for_manual_facts",
+      "normalized_fact_evidence": {"model": "Z50II", "weight_g_body_only": 495, "storage": "sd_uhs_ii", "battery": "en_el25a", "video": "uhd_4k_60"}
+    },
+    {
+      "source_id": "nikon_z6ii_official_20260805",
+      "source_name": "Nikon Z6II product and specifications",
+      "canonical_url": "https://www.nikonusa.com/p/z-6ii/1659/overview",
+      "retrieved_at": "2026-08-05T19:35:00Z",
+      "source_type": "official_manufacturer",
+      "terms_review_status": "approved_for_manual_facts",
+      "normalized_fact_evidence": {"model": "Z6II", "weight_g_body_only": 615, "storage": ["sd_uhs_ii", "cfexpress_b"], "battery": "en_el15c", "video": "uhd_4k_60_dx_crop"}
+    },
+    {
+      "source_id": "sony_a6700_official_20260805",
+      "source_name": "Sony Alpha 6700 product and specifications",
+      "canonical_url": "https://electronics.sony.com/imaging/interchangeable-lens-cameras/aps-c/p/ilce6700-b",
+      "retrieved_at": "2026-08-05T19:35:00Z",
+      "source_type": "official_manufacturer",
+      "terms_review_status": "approved_for_manual_facts",
+      "normalized_fact_evidence": {"model": "ILCE-6700", "weight_g_body_only": 409, "battery": "np_fz100", "video": "uhd_4k_60_10bit"}
+    },
+    {
+      "source_id": "sony_a7iv_official_20260805",
+      "source_name": "Sony Alpha 7 IV product and specifications",
+      "canonical_url": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7m4/specifications",
+      "retrieved_at": "2026-08-05T19:35:00Z",
+      "source_type": "official_manufacturer",
+      "terms_review_status": "approved_for_manual_facts",
+      "normalized_fact_evidence": {"model": "ILCE-7M4", "weight_g_body_only": 573, "battery": "np_fz100", "video": "uhd_4k_60_super35_10bit"}
+    },
+    {
+      "source_id": "nikon_z2470f4_official_20260805",
+      "source_name": "NIKKOR Z 24-70mm f/4 S product page",
+      "canonical_url": "https://www.nikonusa.com/p/nikkor-z-24-70mm-f4-s/20072/overview",
+      "retrieved_at": "2026-08-05T19:35:00Z",
+      "source_type": "official_manufacturer",
+      "terms_review_status": "approved_for_manual_facts",
+      "normalized_fact_evidence": {"mount": "nikon_z", "focal_mm": [24, 70], "weight_g": 500, "price_usd": 999.95}
+    },
+    {
+      "source_id": "nikon_z40f2_official_20260805",
+      "source_name": "NIKKOR Z 40mm f/2 product page",
+      "canonical_url": "https://www.nikonusa.com/p/nikkor-z-40mm-f2/20102/overview",
+      "retrieved_at": "2026-08-05T19:35:00Z",
+      "source_type": "official_manufacturer",
+      "terms_review_status": "approved_for_manual_facts",
+      "normalized_fact_evidence": {"mount": "nikon_z", "focal_mm": [40, 40], "weight_g": 170, "price_usd": 229.95}
+    },
+    {
+      "source_id": "nikon_z1430f4_official_20260805",
+      "source_name": "NIKKOR Z 14-30mm f/4 S product page",
+      "canonical_url": "https://www.nikonusa.com/p/nikkor-z-14-30mm-f4-s/20070/overview",
+      "retrieved_at": "2026-08-05T19:35:00Z",
+      "source_type": "official_manufacturer",
+      "terms_review_status": "approved_for_manual_facts",
+      "normalized_fact_evidence": {"mount": "nikon_z", "focal_mm": [14, 30], "weight_g": 485, "price_usd": 1099.95}
+    },
+    {
+      "source_id": "nikon_z70180f28_official_20260805",
+      "source_name": "NIKKOR Z 70-180mm f/2.8 product page",
+      "canonical_url": "https://www.nikonusa.com/p/nikkor-z-70-180mm-f28/20120/overview",
+      "retrieved_at": "2026-08-05T19:35:00Z",
+      "source_type": "official_manufacturer",
+      "terms_review_status": "approved_for_manual_facts",
+      "normalized_fact_evidence": {"mount": "nikon_z", "focal_mm": [70, 180], "weight_g": 795, "price_usd": 1199.95}
+    },
+    {
+      "source_id": "nikon_z180600_official_20260805",
+      "source_name": "NIKKOR Z 180-600mm f/5.6-6.3 VR product page",
+      "canonical_url": "https://www.nikonusa.com/p/nikkor-z-180-600mm-f56-63-vr/20117/overview",
+      "retrieved_at": "2026-08-05T19:35:00Z",
+      "source_type": "official_manufacturer",
+      "terms_review_status": "approved_for_manual_facts",
+      "normalized_fact_evidence": {"mount": "nikon_z", "focal_mm": [180, 600], "weight_g": 1955, "price_usd": 2099.95}
+    },
+    {
+      "source_id": "nikon_z100400_official_20260805",
+      "source_name": "NIKKOR Z 100-400mm f/4.5-5.6 VR S product page",
+      "canonical_url": "https://www.nikonusa.com/p/nikkor-z-100-400mm-f45-56-vr-s/20106/overview",
+      "retrieved_at": "2026-08-05T19:35:00Z",
+      "source_type": "official_manufacturer",
+      "terms_review_status": "approved_for_manual_facts",
+      "normalized_fact_evidence": {"mount": "nikon_z", "focal_mm": [100, 400], "weight_g": 1435, "price_usd": 2299.95}
+    },
+    {
+      "source_id": "sony_pz1650_official_20260805",
+      "source_name": "Sony E PZ 16-50mm OSS II product page",
+      "canonical_url": "https://electronics.sony.com/imaging/lenses/aps-c-e-mount/p/selp16502",
+      "retrieved_at": "2026-08-05T19:35:00Z",
+      "source_type": "official_manufacturer",
+      "terms_review_status": "approved_for_manual_facts",
+      "normalized_fact_evidence": {"mount": "sony_e", "focal_mm": [16, 50], "weight_g": 107, "price_usd": 349.99}
+    },
+    {
+      "source_id": "sony_e15f14_official_20260805",
+      "source_name": "Sony E 15mm f/1.4 G product page",
+      "canonical_url": "https://electronics.sony.com/imaging/lenses/all-e-mount/p/sel15f14g",
+      "retrieved_at": "2026-08-05T19:35:00Z",
+      "source_type": "official_manufacturer",
+      "terms_review_status": "approved_for_manual_facts",
+      "normalized_fact_evidence": {"mount": "sony_e", "focal_mm": [15, 15], "weight_g": 219, "price_usd": 949.99}
+    },
+    {
+      "source_id": "sony_fepz1635_official_20260805",
+      "source_name": "Sony FE PZ 16-35mm f/4 G product page",
+      "canonical_url": "https://electronics.sony.com/imaging/lenses/all-e-mount/p/selp1635g",
+      "retrieved_at": "2026-08-05T19:35:00Z",
+      "source_type": "official_manufacturer",
+      "terms_review_status": "approved_for_manual_facts",
+      "normalized_fact_evidence": {"mount": "sony_e", "focal_mm": [16, 35], "weight_g": 353, "price_usd": 1299.99}
+    },
+    {
+      "source_id": "sony_e70350_official_20260805",
+      "source_name": "Sony E 70-350mm G OSS product page",
+      "canonical_url": "https://electronics.sony.com/imaging/lenses/aps-c-e-mount/p/sel70350g",
+      "retrieved_at": "2026-08-05T19:35:00Z",
+      "source_type": "official_manufacturer",
+      "terms_review_status": "approved_for_manual_facts",
+      "normalized_fact_evidence": {"mount": "sony_e", "focal_mm": [70, 350], "weight_g": 625, "price_usd": 999.99}
+    },
+    {
+      "source_id": "sony_fe100400_official_20260805",
+      "source_name": "Sony FE 100-400mm GM OSS product page",
+      "canonical_url": "https://electronics.sony.com/imaging/lenses/all-e-mount/p/sel100400gm",
+      "retrieved_at": "2026-08-05T19:35:00Z",
+      "source_type": "official_manufacturer",
+      "terms_review_status": "approved_for_manual_facts",
+      "normalized_fact_evidence": {"mount": "sony_e", "focal_mm": [100, 400], "weight_g": 1395, "price_usd": 2799.99}
+    },
+    {
+      "source_id": "sony_fe200600_official_20260805",
+      "source_name": "Sony FE 200-600mm G OSS product page",
+      "canonical_url": "https://electronics.sony.com/imaging/lenses/all-e-mount/p/sel200600g",
+      "retrieved_at": "2026-08-05T19:35:00Z",
+      "source_type": "official_manufacturer",
+      "terms_review_status": "approved_for_manual_facts",
+      "normalized_fact_evidence": {"mount": "sony_e", "focal_mm": [200, 600], "weight_g": 2115, "price_usd": 2099.99}
+    },
+    {
+      "source_id": "nikon_enel15c_official_20260805",
+      "source_name": "Nikon EN-EL15c product and Z6II accessories",
+      "canonical_url": "https://www.nikonusa.com/p/en-el15c-rechargeable-li-ion-battery/27213/overview",
+      "retrieved_at": "2026-08-05T19:35:00Z",
+      "source_type": "official_manufacturer",
+      "terms_review_status": "approved_for_manual_facts",
+      "normalized_fact_evidence": {"model": "EN-EL15c", "weight_g": 79, "compatible": ["en_el15c"], "price_usd": 81.95}
+    },
+    {
+      "source_id": "nikon_enel25a_official_20260805",
+      "source_name": "Nikon EN-EL25a product page",
+      "canonical_url": "https://www.nikonusa.com/p/en-el25a-rechargeable-lithium-ion-battery/27233/overview",
+      "retrieved_at": "2026-08-05T19:35:00Z",
+      "source_type": "official_manufacturer",
+      "terms_review_status": "approved_for_manual_facts",
+      "normalized_fact_evidence": {"model": "EN-EL25a", "weight_g": 54, "compatible": ["en_el25a"], "offer": "no_verified_new_offer"}
+    },
+    {
+      "source_id": "sony_npfz100_official_20260805",
+      "source_name": "Sony NP-FZ100 battery product page",
+      "canonical_url": "https://electronics.sony.com/imaging/imaging-accessories/interchangeable-lens-camera-accessories/p/npfz100",
+      "retrieved_at": "2026-08-05T19:35:00Z",
+      "source_type": "official_manufacturer",
+      "terms_review_status": "approved_for_manual_facts",
+      "normalized_fact_evidence": {"model": "NP-FZ100", "weight_g": 83, "compatible": ["np_fz100"], "price_usd": 89.99}
+    },
+    {
+      "source_id": "sony_sfm128t_official_20260805",
+      "source_name": "Sony SF-M128T UHS-II SD card product page",
+      "canonical_url": "https://electronics.sony.com/imaging/imaging-accessories/media/p/sfm128t-t1",
+      "retrieved_at": "2026-08-05T19:35:00Z",
+      "source_type": "official_manufacturer",
+      "terms_review_status": "approved_for_manual_facts",
+      "normalized_fact_evidence": {"model": "SF-M128T", "weight_g": 2, "interface": "sd_uhs_ii", "price_usd": 124.99}
+    },
+    {
+      "source_id": "sony_sfg128t_official_20260805",
+      "source_name": "Sony SF-G128T UHS-II SD card product page",
+      "canonical_url": "https://electronics.sony.com/imaging/imaging-accessories/media/p/sfg128t-t1",
+      "retrieved_at": "2026-08-05T19:35:00Z",
+      "source_type": "official_manufacturer",
+      "terms_review_status": "approved_for_manual_facts",
+      "normalized_fact_evidence": {"model": "SF-G128T", "weight_g": 2, "interface": "sd_uhs_ii", "price_usd": 244.99}
+    },
+    {
+      "source_id": "sony_ecmg1_official_20260805",
+      "source_name": "Sony ECM-G1 microphone product page",
+      "canonical_url": "https://electronics.sony.com/imaging/imaging-accessories/flashes-lights-microphones/p/ecmg1-syu",
+      "retrieved_at": "2026-08-05T19:35:00Z",
+      "source_type": "official_manufacturer",
+      "terms_review_status": "approved_for_manual_facts",
+      "normalized_fact_evidence": {"model": "ECM-G1", "weight_g": 34, "interfaces": ["mic_3_5mm", "sony_mi_shoe"], "price_usd": 174.99}
+    }
+  ],
+  "bodies": [
+    {
+      "product_id": "nikon_z50ii",
+      "manufacturer": "Nikon",
+      "model_name": "Z50II",
+      "product_type": "camera_body",
+      "lifecycle_status": "active",
+      "weight_g": 495,
+      "mount": "nikon_z",
+      "sensor_format": "aps_c",
+      "effective_megapixels": 20.9,
+      "in_body_stabilization": false,
+      "autofocus_system": "hybrid_phase_contrast_subject_detection",
+      "native_iso_max": 51200,
+      "body_width_mm": 127,
+      "body_height_mm": 96.8,
+      "body_depth_mm": 66.5,
+      "storage_interfaces": ["sd_uhs_ii"],
+      "battery_model": "en_el25a",
+      "audio_interfaces": ["mic_3_5mm"],
+      "capture_modes": [
+        {"mode_id": "z50ii_raw_11fps", "kind": "burst", "frame_rate_fps": 11, "file_format": "raw", "autofocus_continuous": true, "autoexposure_continuous": true, "shutter_type": "mechanical", "resolution": "full_resolution"},
+        {"mode_id": "z50ii_4k60", "kind": "video", "frame_rate_fps": 60, "file_format": "h265", "autofocus_continuous": true, "resolution": "uhd_4k", "crop": "dx_1_5x", "codec": "h265", "bit_depth": 10}
+      ],
+      "offer": {"status": "current_new_offer", "source_id": "nikon_z50ii_official_20260805", "amount_usd": 1009.95, "availability": "in_stock", "observed_at": "2026-08-05T19:35:00Z", "expires_at": "2026-08-11T23:59:59Z"},
+      "fact_source_id": "nikon_z50ii_official_20260805"
+    },
+    {
+      "product_id": "nikon_z6ii",
+      "manufacturer": "Nikon",
+      "model_name": "Z6II",
+      "product_type": "camera_body",
+      "lifecycle_status": "active",
+      "weight_g": 615,
+      "mount": "nikon_z",
+      "sensor_format": "full_frame",
+      "effective_megapixels": 24.5,
+      "in_body_stabilization": true,
+      "autofocus_system": "hybrid_phase_contrast_273_point",
+      "native_iso_max": 51200,
+      "body_width_mm": 134,
+      "body_height_mm": 100.5,
+      "body_depth_mm": 69.5,
+      "storage_interfaces": ["sd_uhs_ii", "cfexpress_b"],
+      "battery_model": "en_el15c",
+      "audio_interfaces": ["mic_3_5mm"],
+      "capture_modes": [
+        {"mode_id": "z6ii_raw_14fps", "kind": "burst", "frame_rate_fps": 14, "file_format": "raw", "autofocus_continuous": true, "autoexposure_continuous": true, "shutter_type": "mechanical", "resolution": "full_resolution"},
+        {"mode_id": "z6ii_4k60", "kind": "video", "frame_rate_fps": 60, "file_format": "h264", "autofocus_continuous": true, "resolution": "uhd_4k", "crop": "dx_1_5x", "codec": "h264", "bit_depth": 8}
+      ],
+      "offer": {"status": "current_new_offer", "source_id": "nikon_z6ii_official_20260805", "amount_usd": 1399.95, "availability": "in_stock", "observed_at": "2026-08-05T19:35:00Z", "expires_at": "2026-08-11T23:59:59Z"},
+      "fact_source_id": "nikon_z6ii_official_20260805"
+    },
+    {
+      "product_id": "sony_a6700",
+      "manufacturer": "Sony",
+      "model_name": "Alpha 6700",
+      "product_type": "camera_body",
+      "lifecycle_status": "active",
+      "weight_g": 409,
+      "mount": "sony_e",
+      "sensor_format": "aps_c",
+      "effective_megapixels": 26,
+      "in_body_stabilization": true,
+      "autofocus_system": "fast_hybrid_ai_subject_recognition",
+      "native_iso_max": 32000,
+      "body_width_mm": 122,
+      "body_height_mm": 69,
+      "body_depth_mm": 75.1,
+      "storage_interfaces": ["sd_uhs_ii"],
+      "battery_model": "np_fz100",
+      "audio_interfaces": ["mic_3_5mm", "sony_mi_shoe"],
+      "capture_modes": [
+        {"mode_id": "a6700_raw_11fps", "kind": "burst", "frame_rate_fps": 11, "file_format": "raw", "autofocus_continuous": true, "autoexposure_continuous": true, "shutter_type": "mechanical", "resolution": "full_resolution"},
+        {"mode_id": "a6700_4k60", "kind": "video", "frame_rate_fps": 60, "file_format": "h265", "autofocus_continuous": true, "resolution": "uhd_4k", "crop": "none", "codec": "h265", "bit_depth": 10}
+      ],
+      "offer": {"status": "current_new_offer", "source_id": "sony_a6700_official_20260805", "amount_usd": 1499.99, "availability": "in_stock", "observed_at": "2026-08-05T19:35:00Z", "expires_at": "2026-08-11T23:59:59Z"},
+      "fact_source_id": "sony_a6700_official_20260805"
+    },
+    {
+      "product_id": "sony_a7iv",
+      "manufacturer": "Sony",
+      "model_name": "Alpha 7 IV",
+      "product_type": "camera_body",
+      "lifecycle_status": "active",
+      "weight_g": 573,
+      "mount": "sony_e",
+      "sensor_format": "full_frame",
+      "effective_megapixels": 33,
+      "in_body_stabilization": true,
+      "autofocus_system": "fast_hybrid_real_time_tracking",
+      "native_iso_max": 51200,
+      "body_width_mm": 131.3,
+      "body_height_mm": 96.4,
+      "body_depth_mm": 79.8,
+      "storage_interfaces": ["sd_uhs_ii", "cfexpress_a"],
+      "battery_model": "np_fz100",
+      "audio_interfaces": ["mic_3_5mm", "sony_mi_shoe"],
+      "capture_modes": [
+        {"mode_id": "a7iv_raw_10fps", "kind": "burst", "frame_rate_fps": 10, "file_format": "raw", "autofocus_continuous": true, "autoexposure_continuous": true, "shutter_type": "mechanical", "resolution": "full_resolution"},
+        {"mode_id": "a7iv_4k60", "kind": "video", "frame_rate_fps": 60, "file_format": "h265", "autofocus_continuous": true, "resolution": "uhd_4k", "crop": "aps_c_1_5x", "codec": "h265", "bit_depth": 10}
+      ],
+      "offer": {"status": "current_new_offer", "source_id": "sony_a7iv_official_20260805", "amount_usd": 1999.99, "availability": "in_stock", "observed_at": "2026-08-05T19:35:00Z", "expires_at": "2026-08-11T23:59:59Z"},
+      "fact_source_id": "sony_a7iv_official_20260805"
+    }
+  ],
+  "lenses": [
+    {"product_id": "nikon_z_24_70_f4", "manufacturer": "Nikon", "model_name": "NIKKOR Z 24-70mm f/4 S", "product_type": "lens", "lifecycle_status": "active", "weight_g": 500, "mount": "nikon_z", "sensor_coverage": "full_frame", "focal_length_min_mm": 24, "focal_length_max_mm": 70, "maximum_aperture": 4, "optical_stabilization": false, "roles": ["standard_zoom"], "offer": {"status": "current_new_offer", "source_id": "nikon_z2470f4_official_20260805", "amount_usd": 999.95, "availability": "in_stock", "observed_at": "2026-08-05T19:35:00Z", "expires_at": "2026-08-19T23:59:59Z"}, "fact_source_id": "nikon_z2470f4_official_20260805"},
+    {"product_id": "nikon_z_40_f2", "manufacturer": "Nikon", "model_name": "NIKKOR Z 40mm f/2", "product_type": "lens", "lifecycle_status": "active", "weight_g": 170, "mount": "nikon_z", "sensor_coverage": "full_frame", "focal_length_min_mm": 40, "focal_length_max_mm": 40, "maximum_aperture": 2, "optical_stabilization": false, "roles": ["compact_prime"], "offer": {"status": "current_new_offer", "source_id": "nikon_z40f2_official_20260805", "amount_usd": 229.95, "availability": "in_stock", "observed_at": "2026-08-05T19:35:00Z", "expires_at": "2026-08-19T23:59:59Z"}, "fact_source_id": "nikon_z40f2_official_20260805"},
+    {"product_id": "nikon_z_14_30_f4", "manufacturer": "Nikon", "model_name": "NIKKOR Z 14-30mm f/4 S", "product_type": "lens", "lifecycle_status": "active", "weight_g": 485, "mount": "nikon_z", "sensor_coverage": "full_frame", "focal_length_min_mm": 14, "focal_length_max_mm": 30, "maximum_aperture": 4, "optical_stabilization": false, "roles": ["wide_zoom"], "offer": {"status": "current_new_offer", "source_id": "nikon_z1430f4_official_20260805", "amount_usd": 1099.95, "availability": "in_stock", "observed_at": "2026-08-05T19:35:00Z", "expires_at": "2026-08-19T23:59:59Z"}, "fact_source_id": "nikon_z1430f4_official_20260805"},
+    {"product_id": "nikon_z_70_180_f28", "manufacturer": "Nikon", "model_name": "NIKKOR Z 70-180mm f/2.8", "product_type": "lens", "lifecycle_status": "active", "weight_g": 795, "mount": "nikon_z", "sensor_coverage": "full_frame", "focal_length_min_mm": 70, "focal_length_max_mm": 180, "maximum_aperture": 2.8, "optical_stabilization": false, "roles": ["telephoto"], "offer": {"status": "current_new_offer", "source_id": "nikon_z70180f28_official_20260805", "amount_usd": 1199.95, "availability": "in_stock", "observed_at": "2026-08-05T19:35:00Z", "expires_at": "2026-08-19T23:59:59Z"}, "fact_source_id": "nikon_z70180f28_official_20260805"},
+    {"product_id": "nikon_z_180_600", "manufacturer": "Nikon", "model_name": "NIKKOR Z 180-600mm f/5.6-6.3 VR", "product_type": "lens", "lifecycle_status": "active", "weight_g": 1955, "mount": "nikon_z", "sensor_coverage": "full_frame", "focal_length_min_mm": 180, "focal_length_max_mm": 600, "maximum_aperture": 5.6, "optical_stabilization": true, "roles": ["telephoto"], "offer": {"status": "current_new_offer", "source_id": "nikon_z180600_official_20260805", "amount_usd": 2099.95, "availability": "in_stock", "observed_at": "2026-08-05T19:35:00Z", "expires_at": "2026-08-19T23:59:59Z"}, "fact_source_id": "nikon_z180600_official_20260805"},
+    {"product_id": "nikon_z_100_400", "manufacturer": "Nikon", "model_name": "NIKKOR Z 100-400mm f/4.5-5.6 VR S", "product_type": "lens", "lifecycle_status": "active", "weight_g": 1435, "mount": "nikon_z", "sensor_coverage": "full_frame", "focal_length_min_mm": 100, "focal_length_max_mm": 400, "maximum_aperture": 4.5, "optical_stabilization": true, "roles": ["telephoto"], "offer": {"status": "current_new_offer", "source_id": "nikon_z100400_official_20260805", "amount_usd": 2299.95, "availability": "in_stock", "observed_at": "2026-08-05T19:35:00Z", "expires_at": "2026-08-19T23:59:59Z"}, "fact_source_id": "nikon_z100400_official_20260805"},
+    {"product_id": "sony_e_pz_16_50", "manufacturer": "Sony", "model_name": "E PZ 16-50mm OSS II", "product_type": "lens", "lifecycle_status": "active", "weight_g": 107, "mount": "sony_e", "sensor_coverage": "aps_c", "focal_length_min_mm": 16, "focal_length_max_mm": 50, "maximum_aperture": 3.5, "optical_stabilization": true, "roles": ["standard_zoom"], "offer": {"status": "current_new_offer", "source_id": "sony_pz1650_official_20260805", "amount_usd": 349.99, "availability": "in_stock", "observed_at": "2026-08-05T19:35:00Z", "expires_at": "2026-08-19T23:59:59Z"}, "fact_source_id": "sony_pz1650_official_20260805"},
+    {"product_id": "sony_e_15_f14", "manufacturer": "Sony", "model_name": "E 15mm f/1.4 G", "product_type": "lens", "lifecycle_status": "active", "weight_g": 219, "mount": "sony_e", "sensor_coverage": "aps_c", "focal_length_min_mm": 15, "focal_length_max_mm": 15, "maximum_aperture": 1.4, "optical_stabilization": false, "roles": ["compact_prime"], "offer": {"status": "current_new_offer", "source_id": "sony_e15f14_official_20260805", "amount_usd": 949.99, "availability": "in_stock", "observed_at": "2026-08-05T19:35:00Z", "expires_at": "2026-08-19T23:59:59Z"}, "fact_source_id": "sony_e15f14_official_20260805"},
+    {"product_id": "sony_fe_pz_16_35", "manufacturer": "Sony", "model_name": "FE PZ 16-35mm f/4 G", "product_type": "lens", "lifecycle_status": "active", "weight_g": 353, "mount": "sony_e", "sensor_coverage": "full_frame", "focal_length_min_mm": 16, "focal_length_max_mm": 35, "maximum_aperture": 4, "optical_stabilization": false, "roles": ["wide_zoom"], "offer": {"status": "current_new_offer", "source_id": "sony_fepz1635_official_20260805", "amount_usd": 1299.99, "availability": "in_stock", "observed_at": "2026-08-05T19:35:00Z", "expires_at": "2026-08-19T23:59:59Z"}, "fact_source_id": "sony_fepz1635_official_20260805"},
+    {"product_id": "sony_e_70_350", "manufacturer": "Sony", "model_name": "E 70-350mm G OSS", "product_type": "lens", "lifecycle_status": "active", "weight_g": 625, "mount": "sony_e", "sensor_coverage": "aps_c", "focal_length_min_mm": 70, "focal_length_max_mm": 350, "maximum_aperture": 4.5, "optical_stabilization": true, "roles": ["telephoto"], "offer": {"status": "current_new_offer", "source_id": "sony_e70350_official_20260805", "amount_usd": 999.99, "availability": "in_stock", "observed_at": "2026-08-05T19:35:00Z", "expires_at": "2026-08-19T23:59:59Z"}, "fact_source_id": "sony_e70350_official_20260805"},
+    {"product_id": "sony_fe_100_400", "manufacturer": "Sony", "model_name": "FE 100-400mm GM OSS", "product_type": "lens", "lifecycle_status": "active", "weight_g": 1395, "mount": "sony_e", "sensor_coverage": "full_frame", "focal_length_min_mm": 100, "focal_length_max_mm": 400, "maximum_aperture": 4.5, "optical_stabilization": true, "roles": ["telephoto"], "offer": {"status": "current_new_offer", "source_id": "sony_fe100400_official_20260805", "amount_usd": 2799.99, "availability": "in_stock", "observed_at": "2026-08-05T19:35:00Z", "expires_at": "2026-08-19T23:59:59Z"}, "fact_source_id": "sony_fe100400_official_20260805"},
+    {"product_id": "sony_fe_200_600", "manufacturer": "Sony", "model_name": "FE 200-600mm G OSS", "product_type": "lens", "lifecycle_status": "active", "weight_g": 2115, "mount": "sony_e", "sensor_coverage": "full_frame", "focal_length_min_mm": 200, "focal_length_max_mm": 600, "maximum_aperture": 5.6, "optical_stabilization": true, "roles": ["telephoto"], "offer": {"status": "current_new_offer", "source_id": "sony_fe200600_official_20260805", "amount_usd": 2099.99, "availability": "in_stock", "observed_at": "2026-08-05T19:35:00Z", "expires_at": "2026-08-19T23:59:59Z"}, "fact_source_id": "sony_fe200600_official_20260805"}
+  ],
+  "accessories": [
+    {"product_id": "nikon_en_el15c", "manufacturer": "Nikon", "model_name": "EN-EL15c", "product_type": "accessory", "lifecycle_status": "active", "weight_g": 79, "accessory_class": "power", "interfaces": ["nikon_en_el15_bay"], "compatible_battery_models": ["en_el15c"], "offer": {"status": "current_new_offer", "source_id": "nikon_enel15c_official_20260805", "amount_usd": 81.95, "availability": "in_stock", "observed_at": "2026-08-05T19:35:00Z", "expires_at": "2026-08-19T23:59:59Z"}, "fact_source_id": "nikon_enel15c_official_20260805"},
+    {"product_id": "nikon_en_el25a", "manufacturer": "Nikon", "model_name": "EN-EL25a", "product_type": "accessory", "lifecycle_status": "active", "weight_g": 54, "accessory_class": "power", "interfaces": ["nikon_en_el25_bay"], "compatible_battery_models": ["en_el25a"], "offer": {"status": "no_verified_new_offer", "source_id": "nikon_enel25a_official_20260805", "reason_code": "official_store_not_currently_orderable"}, "fact_source_id": "nikon_enel25a_official_20260805"},
+    {"product_id": "sony_np_fz100", "manufacturer": "Sony", "model_name": "NP-FZ100", "product_type": "accessory", "lifecycle_status": "active", "weight_g": 83, "accessory_class": "power", "interfaces": ["sony_z_battery_bay"], "compatible_battery_models": ["np_fz100"], "offer": {"status": "current_new_offer", "source_id": "sony_npfz100_official_20260805", "amount_usd": 89.99, "availability": "in_stock", "observed_at": "2026-08-05T19:35:00Z", "expires_at": "2026-08-19T23:59:59Z"}, "fact_source_id": "sony_npfz100_official_20260805"},
+    {"product_id": "sony_sf_m128t", "manufacturer": "Sony", "model_name": "SF-M128T UHS-II SDXC", "product_type": "accessory", "lifecycle_status": "active", "weight_g": 2, "accessory_class": "storage", "interfaces": ["sd_uhs_ii"], "compatible_battery_models": [], "offer": {"status": "current_new_offer", "source_id": "sony_sfm128t_official_20260805", "amount_usd": 124.99, "availability": "in_stock", "observed_at": "2026-08-05T19:35:00Z", "expires_at": "2026-08-19T23:59:59Z"}, "fact_source_id": "sony_sfm128t_official_20260805"},
+    {"product_id": "sony_sf_g128t", "manufacturer": "Sony", "model_name": "SF-G128T UHS-II SDXC", "product_type": "accessory", "lifecycle_status": "active", "weight_g": 2, "accessory_class": "storage", "interfaces": ["sd_uhs_ii"], "compatible_battery_models": [], "offer": {"status": "current_new_offer", "source_id": "sony_sfg128t_official_20260805", "amount_usd": 244.99, "availability": "in_stock", "observed_at": "2026-08-05T19:35:00Z", "expires_at": "2026-08-19T23:59:59Z"}, "fact_source_id": "sony_sfg128t_official_20260805"},
+    {"product_id": "sony_ecm_g1", "manufacturer": "Sony", "model_name": "ECM-G1", "product_type": "accessory", "lifecycle_status": "active", "weight_g": 34, "accessory_class": "audio", "interfaces": ["mic_3_5mm", "sony_mi_shoe"], "compatible_battery_models": [], "offer": {"status": "current_new_offer", "source_id": "sony_ecmg1_official_20260805", "amount_usd": 174.99, "availability": "in_stock", "observed_at": "2026-08-05T19:35:00Z", "expires_at": "2026-08-19T23:59:59Z"}, "fact_source_id": "sony_ecmg1_official_20260805"}
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "policy_id": "camera-catalog-source-policy-v1",
+  "catalog_scope": {
+    "market": "US",
+    "product_types": [
+      "camera_body"
+    ],
+    "manufacturers": [
+      "Canon",
+      "Nikon",
+      "Sony"
+    ],
+    "starter_target_per_manufacturer": 2,
+    "day_2_acceptance_minimum_camera_bodies": 100,
+    "day_2_minimum_per_manufacturer": 25,
+    "catalog_maximum_records": 500,
+    "catalog_artifact_maximum_bytes": 4194304,
+    "supported_use_cases": [
+      "travel_family",
+      "wildlife_sports",
+      "hybrid_content_video"
+    ]
+  },
+  "recommendation_scope": {
+    "schema_version": 1,
+    "product_types": [
+      "camera_body",
+      "lens",
+      "accessory",
+      "adapter"
+    ],
+    "manufacturers": [
+      "Nikon",
+      "Sony"
+    ],
+    "minimum_lenses": 12,
+    "minimum_accessories": 6,
+    "minimum_complete_systems_per_journey": 6,
+    "condition": "new",
+    "unknown_package_facts": "exclude_package"
+  },
+  "source_boundary": {
+    "allowed_hosts": [
+      "electronics.sony.com",
+      "en.wikipedia.org",
+      "www.nikonusa.com",
+      "www.sony.com",
+      "www.usa.canon.com"
+    ],
+    "allowed_source_types": [
+      "official_manufacturer"
+      ,"open_reference"
+    ],
+    "allowed_page_types": [
+      "compatibility",
+      "manual",
+      "product",
+      "specification",
+      "support"
+      ,"wiki_revision"
+    ],
+    "discovery_only_source_types": [
+      "search_result"
+    ],
+    "prohibited_source_types": [
+      "affiliate_page",
+      "ai_generated",
+      "anonymous_forum",
+      "retailer_page",
+      "search_snippet",
+      "untraceable_copy"
+    ],
+    "terms_and_robots_review_required_before_automated_retrieval": true,
+    "runtime_network_access": false,
+    "standard_test_network_access": false,
+    "live_retailer_scraping": false
+  },
+  "allowed_factual_fields": [
+    "autofocus_points",
+    "autofocus_system",
+    "battery_model",
+    "body_weight_g",
+    "continuous_shooting_fps",
+    "body_depth_mm",
+    "body_height_mm",
+    "body_width_mm",
+    "effective_megapixels",
+    "expanded_iso_max",
+    "expanded_iso_min",
+    "fully_articulating_screen",
+    "image_height_px",
+    "image_processor",
+    "image_width_px",
+    "in_body_stabilization",
+    "lens_mount",
+    "manufacturer",
+    "manufacturer_list_price_amount",
+    "manufacturer_product_id",
+    "market",
+    "max_water_depth_m",
+    "max_video_frame_rate_fps",
+    "max_video_resolution",
+    "model_name",
+    "native_iso_max",
+    "native_iso_min",
+    "price_currency",
+    "price_observed_on",
+    "product_status",
+    "product_type",
+    "release_date",
+    "rear_display_resolution_dots",
+    "rear_display_size_in",
+    "sensor_format",
+    "sensor_height_mm",
+    "sensor_type",
+    "sensor_width_mm",
+    "supports_cfexpress_cards",
+    "supports_sd_cards",
+    "touchscreen",
+    "underwater_capable",
+    "viewfinder_resolution_dots",
+    "viewfinder_type",
+    "waterproof",
+    "weather_sealed",
+    "accessory_class",
+    "audio_interfaces",
+    "capture_modes",
+    "compatible_battery_models",
+    "focal_length_max_mm",
+    "focal_length_min_mm",
+    "interfaces",
+    "lifecycle_status",
+    "maximum_aperture",
+    "optical_stabilization",
+    "roles",
+    "sensor_coverage",
+    "storage_interfaces",
+    "weight_g"
+  ],
+  "deterministic_derivations": {
+    "effective_megapixels": {
+      "formula": "floor(image_width_px * image_height_px / 100000) / 10",
+      "formula_version": "derived_effective_megapixels_v1",
+      "inputs": [
+        "image_width_px",
+        "image_height_px"
+      ],
+      "missing_input_outcome": "unavailable",
+      "sourced_value_precedence": true
+    }
+  },
+  "required_provenance_fields": [
+    "canonical_url",
+    "content_hash",
+    "retrieved_at",
+    "source_name",
+    "source_type",
+    "verification_method",
+    "verification_status"
+    ,"license_id"
+    ,"attribution_required"
+    ,"confidence_score"
+  ],
+  "allowed_retained_artifacts": [
+    "field_provenance",
+    "normalized_facts",
+    "source_metadata"
+  ],
+  "forbidden_fields_or_artifacts": [
+    "ai_generated_specification",
+    "copied_html",
+    "image_binary",
+    "image_url",
+    "marketing_copy",
+    "review_quote",
+    "search_snippet",
+    "tagline"
+  ],
+  "freshness_classes": {
+    "availability": {
+      "max_age_days": 30,
+      "on_expiry": "stale_warning"
+    },
+    "compatibility": {
+      "max_age_days": 90,
+      "on_expiry": "human_review"
+    },
+    "identity": {
+      "max_age_days": 365,
+      "on_expiry": "stale_warning"
+    },
+    "manufacturer_list_price": {
+      "max_age_days": 14,
+      "on_expiry": "exclude_from_current_price"
+    },
+    "support_firmware": {
+      "max_age_days": 30,
+      "on_expiry": "stale_warning"
+    },
+    "technical_specification": {
+      "max_age_days": 180,
+      "on_expiry": "stale_warning"
+    }
+  },
+  "review_workflow": {
+    "states": [
+      "acquired",
+      "parsed",
+      "pending_review",
+      "verified",
+      "rejected",
+      "stale",
+      "conflict"
+    ],
+    "publishable_states": [
+      "verified",
+      "stale"
+    ],
+    "stale_requires_warning": true,
+    "conflict_requires_human_review": true,
+    "unknown_values": "unavailable"
+  },
+  "rejection_reasons": [
+    "copied_or_unlicensed_content",
+    "field_not_allowlisted",
+    "missing_provenance",
+    "retailer_or_price_source_not_approved",
+    "search_result_used_as_truth",
+    "source_type_not_approved",
+    "terms_or_robots_review_missing",
+    "unapproved_domain",
+    "unverifiable_or_conflicting_fact"
+  ],
+  "privacy_and_security": {
+    "credentials_in_records": false,
+    "personal_data_in_records": false,
+    "raw_authorization_headers_in_records": false
+  }
+}
